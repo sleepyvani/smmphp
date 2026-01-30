@@ -1,0 +1,22 @@
+{
+    "name": "vanixjnk/smm",
+    "description": "A lightweight, zero-dependency PHP client for connecting to compatible SMM Panels.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "sleepyvani",
+            "email": "vanixjnk@gmail.com"
+        }
+    ],
+    "autoload": {
+        "classmap": [
+            "smm.php"
+        ]
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "ext-curl": "*"
+    }
+}
